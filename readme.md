@@ -36,6 +36,8 @@ Campo Grande, MS · Brazil
 
 Each business gets its own subdomain, branding, services and schedule. Customers book or order from their phone with no account and no app install (PWA).
 
+**[Read the case study](https://github.com/AGabrielR/marcai-showcase)**: architecture diagrams, the technical decisions behind it and screenshots of the real system.
+
 Try it as a customer: [book at Salão Aurora](https://salao-aurora.marcaionline.com.br/) or [order at Forno & Afeto](https://forno-e-afeto.marcaionline.com.br/), two sample businesses inside the live system.
 
 - Subdomain tenant isolation, with the tenant resolved before route model binding.
@@ -108,6 +110,8 @@ Have a project, a process that lives in spreadsheets, or an idea you want to bui
 ### Em destaque: Marcaí
 
 **[marcaionline.com.br](https://marcaionline.com.br)** · plataforma de agendamentos e pedidos para pequenos negócios, como barbearias, salões, arenas e confeitarias. Cada negócio ganha o próprio endereço, com a sua marca, seus serviços e a sua agenda, e o cliente agenda pelo celular sem criar conta e sem baixar aplicativo.
+
+**[Leia o estudo de caso](https://github.com/AGabrielR/marcai-showcase)**: diagramas de arquitetura, as decisões técnicas por trás dele e prints do sistema de verdade.
 
 Teste como cliente: [agendar no Salão Aurora](https://salao-aurora.marcaionline.com.br/) ou [fazer um pedido na Forno & Afeto](https://forno-e-afeto.marcaionline.com.br/), dois negócios de exemplo dentro do sistema.
 
